@@ -38,6 +38,7 @@ vim.keymap.set("n", "<A-h>", ":bprevious<CR>", opts)
 
 -- Saving, quitting, etc
 vim.keymap.set("n", "<leader>Q", ":qa!<CR>", opts)
+vim.keymap.set("n", "q", ":q!<CR>", opts)
 vim.keymap.set("n", "<leader>w", ":w<CR>", opts)
 vim.keymap.set("n", "<leader>h", ":nohlsearch<CR>", opts)
 

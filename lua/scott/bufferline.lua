@@ -24,10 +24,10 @@ require("bufferline").setup {
 
 -- buffer mappingsbuffer
 local opts = {noremap = true, silent = true}
-vim.keymap.set("n", "<leader>c", ":bd<CR>", opts)
-vim.keymap.set("n", "<leader>c", ":bd<CR>", opts)
-vim.keymap.set("n", "<A-j>", ":bn<CR>", opts)
-vim.keymap.set("n", "<A-k>", ":bp<CR>", opts)
+vim.keymap.set("n", "<leader>c", ":bp|bd #<CR>", opts)
+
+vim.keymap.set("n", "<S-j>", ":bn<CR>", opts)
+vim.keymap.set("n", "<S-k>", ":bp<CR>", opts)
 
 vim.keymap.set("n", "<leader>1", ":BufferLineGoToBuffer 1<CR>", opts)
 vim.keymap.set("n", "<leader>2", ":BufferLineGoToBuffer 2<CR>", opts)

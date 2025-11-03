@@ -2,7 +2,7 @@
 require('nvim-treesitter.configs').setup {
   -- Add languages to be installed here that you want installed for treesitter
   ensure_installed = {
-    'c', 'cpp', 'lua', 'python', 'typescript', 'help', 'vim',
+    'c', 'cpp', 'lua', 'python', 'typescript', 'vimdoc', 'vim',
     'markdown', 'markdown_inline', 'yaml', 'bash', 'css', 'fish',
     'html', 'java', 'kotlin', 'jsonnet', 'json', 'json5', 'luadoc',
     'scss', 'sql', 'tsx', 'vue',
